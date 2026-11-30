@@ -16,14 +16,6 @@
     "org": true
   },
   {
-    "name": "Crowdin",
-    "login": "crowdin",
-    "avatar": "https://avatars.githubusercontent.com/u/861398?v=4",
-    "amount": 500,
-    "link": "https://github.com/crowdin",
-    "org": true
-  },
-  {
     "name": "Kazuyuki Miyake",
     "login": "k-miyake",
     "avatar": "https://avatars.githubusercontent.com/u/1104403?u=4f4cedddcc848e62cd8f5c1677a8be3485308b7a&v=4",
@@ -293,6 +285,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
     "amount": -1,
     "link": "https://github.com/github",
+    "org": true
+  },
+  {
+    "name": "Crowdin",
+    "login": "crowdin",
+    "avatar": "https://avatars.githubusercontent.com/u/861398?v=4",
+    "amount": -1,
+    "link": "https://github.com/crowdin",
     "org": true
   },
   {
